@@ -9,7 +9,6 @@ import (
 )
 
 var counter int
-var n int
 
 func Inc1() int {
 	counter += 1
